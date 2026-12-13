@@ -21,3 +21,11 @@ Run `vale sync`. Then run `vale docs/`. Add `.vale/styles/Grip/` to `.gitignore`
 
 Push a tag that starts with `v`. The workflow in `.github/workflows/release.yml` builds `Grip.zip`
 and attaches it to a GitHub release.
+
+## License
+
+This project uses the Apache License, Version 2.0. See [LICENSE](LICENSE) or
+http://www.apache.org/licenses/LICENSE-2.0.
+
+Each contribution that you submit for inclusion uses the same license, unless you state
+otherwise.
